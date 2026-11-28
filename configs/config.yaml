@@ -1,0 +1,13 @@
+seed: 42
+
+data:
+  sample_path: "data/sample/mini_pairs.jsonl"
+  processed_path: "data/processed/dataset.jsonl"
+
+models:
+  embedder: "BAAI/bge-m3"
+  nli: "cointegrated/rubert-base-cased-nli-threeway"
+
+thresholds:
+  topic_drift_min: 0.35
+  nli_neutral_max: 0.70
